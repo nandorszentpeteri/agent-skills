@@ -201,7 +201,7 @@ env = { API_KEY = "value" }
 }
 ```
 
-**Fields (remote):** `type: "remote"`, `url`, `headers`, `oauth`, `enabled`, `profile`, `timeout`
+**Fields (remote):** `type: "remote"`, `url`, `headers`, `oauth`, `enabled`, `profile`, `timeout`, `ping_interval`
 **Fields (local):** `type: "local"`, `command` (array!), `environment`, `enabled`, `profile`, `timeout`
 **Profile:** `"always"` | `"lazy"` | `"manual"` | `"off"`
 **Env interpolation:** `{env:VAR}`, `{file:path}`

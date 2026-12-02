@@ -10,10 +10,13 @@ Skills are markdown-based instruction sets that teach AI coding assistants how t
 
 | Skill | Description |
 |-------|-------------|
+| [git-workflow](git-workflow/) | Commit, rebase, push, and PR/MR creation from templates with CODEOWNERS reviewers, on GitHub or GitLab |
 | [git-worktree](git-worktree/) | Manage git worktrees for ticket-based development with automatic naming and lifecycle |
 | [nandors-coding-style](nandors-coding-style/) | Functional coding conventions — factory functions over classes, immutability, pure functions, currying |
 | [setup-agents-config](setup-agents-config/) | Set up AI agent configuration for multi-tool support |
 | [setup-mcp](setup-mcp/) | Add MCP servers to any AI coding tool — knows the correct path, format, and schema for each harness |
+| [submit-code](submit-code/) | Validate (lint, test, review), commit, push, open a PR/MR, and watch CI until merge-ready |
+| [worklog](worklog/) | Private weekly markdown worklog, with a daily routine that scans git, tracker, chat, calendar and email |
 | [write-ticket](write-ticket/) | Write, draft, or extend tickets/issues in Nandor's style for any tracker — Bug, Task, Story, and Investigation types, then file on approval |
 
 ## Global Config Locations
